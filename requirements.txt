@@ -1,0 +1,20 @@
+# this verdsions are for apple silicon macs tro run smoothly without issues further information are given in readme file
+
+# Core API
+fastapi==0.128.0
+uvicorn==0.40.0
+
+# Authentication & Security
+python-jose[cryptography]==3.5.0
+passlib==1.7.4
+bcrypt==3.2.2
+
+# Computer Vision & ML
+mediapipe==0.10.14
+opencv-python==4.8.1.78
+numpy==1.26.4
+scipy==1.11.4
+pillow==12.0.0
+
+# File handling
+python-multipart==0.0.21
